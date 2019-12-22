@@ -13,4 +13,7 @@ Bugfix branch can be deleted after merge to develop is done.
 Should be branched from master or develop branch
 
 ## Develop branch
-Develop branch contains all finished features and bug fixes. Code in master is deployable at all times.
+Develop branch contains all finished features and bug fixes. 
+
+## Master branch
+Code in master is deployable at all times. To this branch improvements from develop branch can only be added.
