@@ -1,6 +1,6 @@
 
+# feature/bugfix --> develop --> master
 
-feature/bugfix -> develop -> master
 
 ## Feature branch
 Each new feature should start from a feature branch. Any feature branch have to have a prefix "/feature-".
